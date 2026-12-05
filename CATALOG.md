@@ -47,6 +47,7 @@ Choose a skill by the result you need. Each name opens its complete instructions
 | Skill | Use it to |
 | --- | --- |
 | [git](skills/git/SKILL.md) | Prepare a scoped Git commit, branch, push or GitHub pull request when the user asks for repository work. |
+| [maintain-fork](skills/maintain-fork/SKILL.md) | Sync a maintained Git fork with upstream on a separate update branch, reapply local patches, verify protected paths and checks, and report without merging to main. |
 | [gauntlet-loop](skills/gauntlet-loop/SKILL.md) | Run bounded rounds of implementation, critique and verification when the user requests iterative review. |
 | [memory](skills/memory/SKILL.md) | Save, correct or remove a durable preference or project fact when the user requests persistent memory. |
 | [skill-creator](skills/skill-creator/SKILL.md) | Turn a recurring task into a discoverable SKILL.md with focused instructions and a realistic acceptance check. |
